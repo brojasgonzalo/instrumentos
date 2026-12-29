@@ -1,0 +1,7 @@
+# Aprende a tocar desde cero
+
+Lecciones de guitarra, bajo y ukelele para personas sin conocimientos de música. 12 lecciones por instrumento.
+
+Página: https://brojasgonzalo.github.io/instrumentos/
+
+Es un solo archivo, `index.html`. Se puede descargar y abrir en el navegador sin conexión. El avance se guarda en el navegador de cada persona.
