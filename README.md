@@ -4,4 +4,6 @@ Lecciones de guitarra, bajo y ukelele para personas sin conocimientos de música
 
 Página: https://brojasgonzalo.github.io/instrumentos/
 
-Es un solo archivo, `index.html`. Se puede descargar y abrir en el navegador sin conexión. El avance se guarda en el navegador de cada persona.
+Para tocar los tres a la vez: https://brojasgonzalo.github.io/instrumentos/tocar-juntos.html
+
+Cada página es un solo archivo. Se puede descargar y abrir en el navegador sin conexión. El avance se guarda en el navegador de cada persona.
